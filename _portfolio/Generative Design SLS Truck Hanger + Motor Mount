@@ -1,0 +1,97 @@
+---
+title: "Truck Hanger + Motor Mount"
+excerpt: "A custom powder printed generative design skateboard part"
+header:
+  image: /assets/img/final-plier-image.jpg
+  teaser: /assets/img/final-plier-image.jpg
+gallery:
+  - image_path: assets/img/iteration1.jpg
+  - image_path: assets/img/iteration2.jpg
+  - image_path: assets/img/spring.jpg
+   
+---
+
+A truck hanger and motor mount for a skateboard all in one powder printed piece made with generative design in CAD.
+
+---
+
+# The Challenge
+
+Traditional truck hangers can be heavy and use excess unnecessary material. The motor mount is often a separate piece from the hanger, requiring more parts. The goal of this project was to create a lightweight hanger for an electic skateboard with an integrated motor mount.
+
+The design needed to:
+
+- Consolidate both the hanger and motor mount into one part
+- Optimize the load paths for simultaneous riding and driving
+- Minimize mass with a minimum safety factor of 2
+- Work with two metals (AlSi10Mg aluminum and 17-4 PH stainless steel)
+- Fit the assembly with all of the other required parts
+- Use generative design to create a lighter part
+
+The result is a part that minimizes the material used while still allowing the skateboard to move and turn properly.
+
+---
+
+# CAD Model
+
+Explore the design in three dimensions and examine how the rigid handles and flexible spring fit together.
+
+<iframe src="https://vanderbilt643.autodesk360.com/shares/public/SH90d2dQT28d5b6028112473af0a02b03be9?mode=embed" width="640" height="480" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true"  frameborder="0"></iframe>
+
+[View the CAD source files](cad/)
+
+---
+
+## Demonstration
+
+See the completed system in action.
+
+![GIF of the pliers opening, closing, and picking up a resistor](/assets/img/plier-demo.gif)
+
+The demonstration shows the handles being squeezed, the jaws gripping a through-hole resistor, and the spring returning the pliers to the open position after release.
+
+The final result is a functional tool fabricated from rigid and flexible polymers, assembled without conventional fasteners, and designed specifically for small-component handling.
+
+---
+
+## Discussion
+
+**1. Generative Design and Powder Bed Fusion**
+
+[3D Printing Meets High Performance in Czinger Hypercars](https://www.asme.org/topics-resources/content/3d-printing-meets-high-performance-in-czinger-hypercars)
+
+Generative design produces organic, lattice-like shapes. It can create hollow sections, smooth blends and thin branches that follow given load paths. These shapes are difficult to machine or cast because a cutting tool can't reach inside, and a mold can't release them. Powder Bed Fusion builds parts one layer at a time and uses powder, so the complexity of the shape costs almost nothing extra. The surrounding powder also supports the part during the build, which means that it needs few support structures. Once the manufacturing limits are gone, generative design can also merge parts that used to be separate pieces.
+
+A commercial example is the Czinger 21C hypercar. Czinger designs its structural parts with computational optimization driven by load and stress data and then prints them in metal. One of these parts, the BrakeNode, merges the brake caliper and the steering knuckle into a single printed structure. This decreases the part count and the weight. The rear subframe and gearbox case are printed the same way. Fewer parts means fewer fasteners and joints that can loosen or crack, less assembly labor, and a simpler supply chain.
+
+**2. Load Cases**
+
+[Print-in-place hinges and joints — OzFDM](https://ozfdm.com.au/blogs/knowledge-base/print-in-place-designs-hinges-joints-and-mechanisms)
+
+Articulated models, chains, and hinges use connected geometries that remain mechanically separate after printing. They demonstrate how a design can incorporate motion without requiring individual components to be assembled afterward.
+
+The key challenge is designing enough clearance to prevent adjacent surfaces from fusing during printing while maintaining sufficient precision for useful motion.
+
+**3. Outcome Comparison**
+
+[Compliant Mechanism Pliers — EduFacturing](https://edufacturing.com/en/projects-library/compliant-mechanism-pliers/)
+
+Compliant mechanisms achieve motion through elastic deformation rather than relying entirely on conventional rotating joints. In the case of pliers, flexible sections can replace mechanical pivots or springs.
+
+This is closely related to our design. Although our TPU spring is a separate component rather than an integrated flexure, both approaches use material deformation to produce motion.
+
+Compliant mechanisms are also relevant to robotic grippers, where flexible structures can help accommodate objects of different shapes and distribute contact forces.
+
+**4. Generative Design Critiques**
+
+[Self-locking multi-material origami structures — Nature Communications](https://www.nature.com/articles/s41467-023-37343-w)
+
+Researchers have demonstrated the use of rigid PLA structures combined with flexible TPU regions to create folding structures and flexible hinges.
+
+This research illustrates how rigid and flexible materials can be assigned different mechanical roles within a single design. It also highlights the importance of the interface between the materials, particularly when the structure experiences repeated deformation.
+
+Our design applies the same general principle through mechanically interlocking dovetail joints rather than relying on a permanently bonded multi-material print.
+
+---
+
+{% include gallery caption="Pliers Gallery" %}
