@@ -115,25 +115,9 @@ Printer resolution and surface roughness of prints can be more of an issue with 
 
 ---
 
-# CAD Model
+# Multimedia
 
-**17-4 PH**
-
-<iframe src="https://vanderbilt643.autodesk360.com/shares/public/SH0b002QT4f665d759cfcbcc6c7b3bcdd5c0?mode=embed" width="640" height="480" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true"  frameborder="0"></iframe>
-
-[View the CAD source files](cad/)
-
-**AlSi10Mg**
-
-<iframe src="https://vanderbilt643.autodesk360.com/shares/public/SH0b002QT4f665d759cfa381709fd2117f0a?mode=embed" width="640" height="480" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true"  frameborder="0"></iframe>
-
-[View the CAD source files](cad/)
-
----
-
-# 3D Rendering
-
-![Pic of the assembly](/assets/img/longboard_render.png)
+![Device dimensions](/assets/img/microfluidic_dim.png)
 
 ---
 
