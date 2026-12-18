@@ -54,6 +54,19 @@ The final result is a functional tool fabricated from rigid and flexible polymer
 
 ---
 
+# Applied Forces
+
+| Name of Force | Magnitude | Where it was applied | Rational
+|---|---|---|---|
+| Rider weight | 221 N per axle end | Both axle ends, toward the deck | 90 kg × 9.81 m/s² = 883 N, split over 2 trucks and 2 wheels per truck |
+| Bump/landing | 550 N per axle end | Both axle ends, toward the deck | ~2.5× rider weight for hitting cracks, curbs and small drops |
+| Carving (lateral) | 130 N per axle | Both axle ends, along the axle, same direction | Tire grip of about 0.6 × 441 N per truck during a hard turn |
+| Motor torque | 8 Nm | Motor mounting hole preserves, about the motor shaft axis | Rated torque of the motor reacting into the mount (reversed for braking) |
+| Belt tension | 630 N | Motor mounting holes toward the wheel pulley, and the drive-side axle end toward the motor | 8 Nm ÷ 0.0127 m pulley radius (16T HTD 5M pulley) |
+| Braking | 90 N per axle end | Both axle ends, pointing backwards | ~0.4 g of braking on 441 N per truck |
+
+---
+
 ## Discussion
 
 **1. Generative Design and Powder Bed Fusion**
