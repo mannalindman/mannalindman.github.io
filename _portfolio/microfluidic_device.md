@@ -119,6 +119,10 @@ Printer resolution and surface roughness of prints can be more of an issue with 
 
 ![Device dimensions](/assets/img/microfluidic_dim.png)
 
+![Casted device](/assets/img/microfluidic_device.jpg)
+
+[![Device working – click to watch on YouTube](https://youtu.be/3_vwljCcCoQ)](https://youtu.be/3_vwljCcCoQ)
+
 ---
 
 ## Demonstration
