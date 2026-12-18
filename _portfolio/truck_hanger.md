@@ -49,7 +49,7 @@ The result is a part that minimizes the material used while still allowing the s
 
 # 3D Rendering
 
-image_path: assets/img/longboard_render.png
+![Pic of the assembly](/assets/img/longboard_render.png)
 
 ---
 
@@ -57,11 +57,13 @@ image_path: assets/img/longboard_render.png
 
 See the completed system in action.
 
-![GIF of the pliers opening, closing, and picking up a resistor](/assets/img/plier-demo.gif)
+![GIF of the assembly driving](/assets/img/drivetrain.gif)
 
-The demonstration shows the handles being squeezed, the jaws gripping a through-hole resistor, and the spring returning the pliers to the open position after release.
+This first GIF shows what the assembly would look like when the skateboard is driving forward.
 
-The final result is a functional tool fabricated from rigid and flexible polymers, assembled without conventional fasteners, and designed specifically for small-component handling.
+![GIF of the assembly turning](/assets/img/turning.gif)
+
+This GIF shows what the assembly would look like when the skateboard is turning, and demonstrates the ability of the hanger to pivot.
 
 ---
 
