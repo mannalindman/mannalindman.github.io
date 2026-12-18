@@ -122,4 +122,3 @@ Printer resolution and surface roughness of prints can be more of an issue with 
 
 [![Device working – click to watch on YouTube](https://youtu.be/3_vwljCcCoQ)](https://youtu.be/3_vwljCcCoQ)
 
-ting or machining a simple shape is faster and cheaper.
