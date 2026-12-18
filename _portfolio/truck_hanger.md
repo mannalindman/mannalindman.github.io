@@ -102,9 +102,8 @@ The two materials used were AlSi10Mg aluminum and 17-4 PH stainless steel. The A
 
 **4. Generative Design Critiques**
 
-Generative design is a useful tool because it explores many shapes I would never have drawn. It helps you find clear load paths between the axles, pivot, kingpin and motor. On the other hand, setting it up took a lot of work. Every preserve, obstacle, constraint and load had to be perfect, and small mistakes change the result significantly or stop the study. The outputs often need cleanup in the Form workspace, can have thin features that are hard to print, and are hard to edit later because they are meshes instead of parametric features. It also depends on expensive powder printing machines, which is a limitation.
+Generative design is a useful tool because it explores many shapes I would never have drawn. It helps you find clear load paths between the axles, pivot, kingpin and motor. On the other hand, setting it up took a lot of work. Every preserve, obstacle, constraint and load had to be perfect, and small mistakes change the result significantly or stop the study. The outputs often need cleanup in the Form workspace, can have thin features that are hard to print, and are hard to edit later because they are meshes instead of parametric features. It also depends on expensive powder printing machines, which is a limitation. Generative design is most useful when weight really matters and production volumes are low: aerospace brackets, racing and hypercar parts, drones, medical implants, and custom one-off parts like this hanger. It is less useful for cheap, high-volume parts, where casting or machining a simple shape is faster and cheaper.
 
-Generative design is most useful when weight really matters and production volumes are low: aerospace brackets, racing and hypercar parts, drones, medical implants, and custom one-off parts like this hanger. It is less useful for cheap, high-volume parts, where casting or machining a simple shape is faster and cheaper.
 ---
 
 {% include gallery caption="Gallery" %}
