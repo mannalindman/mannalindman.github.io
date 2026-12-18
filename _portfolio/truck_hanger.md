@@ -47,6 +47,12 @@ The result is a part that minimizes the material used while still allowing the s
 
 ---
 
+# 3D Rendering
+
+- image_path: assets/img/longboard_render.png
+
+---
+
 ## Demonstration
 
 See the completed system in action.
