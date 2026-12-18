@@ -2,12 +2,11 @@
 title: "Truck Hanger + Motor Mount"
 excerpt: "A custom powder printed generative design skateboard part"
 header:
-  image: /assets/img/final-plier-image.jpg
-  teaser: /assets/img/final-plier-image.jpg
+  image: /assets/img/skateboard_assembly.jpg
+  teaser: /assets/img/hanger.jpg
 gallery:
-  - image_path: assets/img/iteration1.jpg
-  - image_path: assets/img/iteration2.jpg
-  - image_path: assets/img/spring.jpg
+  - image_path: assets/img/skateboard_assembly_side.jpg
+  - image_path: assets/img/hanger_side.jpg
    
 ---
 
@@ -94,4 +93,4 @@ Generative design is a useful tool because it explores many shapes I would never
 Generative design is most useful when weight really matters and production volumes are low: aerospace brackets, racing and hypercar parts, drones, medical implants, and custom one-off parts like this hanger. It is less useful for cheap, high-volume parts, where casting or machining a simple shape is faster and cheaper.
 ---
 
-{% include gallery caption="Pliers Gallery" %}
+{% include gallery caption="Gallery" %}
