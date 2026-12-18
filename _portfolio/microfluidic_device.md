@@ -99,6 +99,22 @@ Set the pump rates to match your outlet split.
 
 ---
 
+# Discussion
+
+Why resin printing compared to other manufacturing techniques? 
+• How could your design be scaled up or modified to handle a wider range of particle 
+sizes? 
+• What factors set the lower limit on the particle size that can be separated with pinch
+flow fractionation?  
+
+Resin printing allows or very fine detail, which is critical on a piece as small as a microfluidic device and uncommon in other printing techniques. It also generates smooth surfaces that are able to bond to glass. It is relatively fast, inexpensive, and easy. Many other printing techniques require a cleanroom or fancier lab, while resin printing can be done anywhere.
+
+Making the channels taller and the pinch wider would allow the design to handle larger particle sizes. Shrinking the pinch would allow for smaller particles. Adding more outlets with new boundaries and pump rates would allow for more variety in particle size. Adjusting pump rates is a simple way to adjust for different sizes without reprinting.
+
+Printer resolution and surface roughness of prints can be more of an issue with smaller particles. Small particles often end up coming close together naturally which shrinks the gap between bands.
+
+---
+
 # CAD Model
 
 **17-4 PH**
