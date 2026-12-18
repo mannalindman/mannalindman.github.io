@@ -1,121 +1,41 @@
-<iframe src="https://vanderbilt643.autodesk360.com/shares/public/SH0b002QT4f665d759cf0b404e0bb4cd0052?mode=embed" width="640" height="480" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true"  frameborder="0"></iframe>
-
 ---
-title: "Microfluidic Device"
-excerpt: "A custom resin printed microfluidic device for separating particles"
+title: "Top-Down Modeling Prosthetic"
+excerpt: "A custom made ultrasound probe holder"
 header:
-  image: /assets/img/microfluidic_device.jpg
-  teaser: /assets/img/microfulidic_device.jpg
+  image: /assets/img/probe.jpg
+  teaser: /assets/img/probe.jpg
    
 ---
 
-A custom microfluidic device for separating different sized particles, designed on CAD and resin printed.
+Allowing Nurse Ellie, who is missing all 5 fingers on her left hand, to hold and use an ultrasound probe holder.
 
 ---
 
 # Introduction
 
-Pinched flow fractionation sorts particles in a liquid by size by directing the flow of the liquid through tiny channels. Two streams of liquid go in, a plain buffer and a liquid carrying the particles. The buffer stream is pumped faster so that the particle stream is directed to flow against one wall as both streams pass through a narrow section called the "pinch." Because of that pressure, every particle gets pushed up against the wall. A particle's center cannot get closer to the wall than its own radius, so big particles sit farther from the wall than the small ones. After the pinch, the channel suddenly gets much wider and the flow spreads out. That small difference in position grows into a big separation. Small particles end up near the wall and large particles end up farther out, so separate outlets at the far end can collect each size.
-
-Enhanced pinch flow incorporates a snake like divider coming down from the pinch. It sends most of the buffer down a "sink path" and spreads out only the thin layer holding the particles.
-
-A situation in which this method would be used in real life would be in finding cancer cells in blood. PFF can be used to separate circulating tumor cells from white blood cells so that doctors and researchers can study them. This method is perfect when it comes to such miniscule cells, as other methods struggle to separate something so tiny accurately.
-
-[Separation of cancer cells from white blood cells by pinched flow fractionation](https://pubs.rsc.org/lc/article/15/24/4598/481492/Separation-of-cancer-cells-from-white-blood-cells)
+Ellie is an ER nurse who is missing all five fingers on her left hand. She still has some of her palm and full wrist mobility. As a nurse, she must give people IVs, and to do that she needs to hold  different sized ultrasound probes. She has tried taping the device to her hand, but this does not work consistently. This project explores a method by which Ellie can attach various sized probes to her hand and still maintain full wrist mobility and flexibility of the device. The device must be able to hold two different sizes of probe, keep the probe close to her palm with 1° of freedom, be chemically compatible with germicidal wipes, and be safe for skin contact.
 
 ---
 
-# Design
+# Approach
 
-| Feature | Value |
-|---|---|
-| Device footprint | 25 mm x 75 mm | 
-| Channel height | 0.3 mm |
-| Pinch width | 0.6 mm |
-| Broad section width | 19 mm |
-| Snake divider wall thickness | 1.5 mm |
-| Inlet/outlet posts | 1 mm diameter |
+To hold the probe, I made two different sized probe holders in CAD and a small round base with threads so that the probe holders could be screwed into the base. This allowed ellie to be able to easily change the sizes of probe holder in between different probes. 
 
-```math
-y_{PFF} = \left(w_p - \frac{D}{2}\right)\frac{w_b}{w_p}
-```
-```math
-y_{EPFF} = \left(\frac{R_E}{R_S} + 1\right)\frac{d_E}{w_p}\,r_p
-```
-```math
-R_E = R_{\text{narrow}} + R_{\text{wide}} = 0.581 + 0.909 = 1.489\ \text{Pa·s/mm}^3
-```
+**CAD Model**
 
-| Particle | Predicted position from top wall |
-|---|---|
-| 53 micrometers | 0.93 mm | 
-| 63 micrometers | 1.10 mm |
-| 125 micrometers | 2.19 mm |
-| 150 micrometers | 2.62 mm |
+<iframe src="https://vanderbilt643.autodesk360.com/shares/public/SH0b002QT4f665d759cf0b404e0bb4cd0052?mode=embed" width="640" height="480" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true"  frameborder="0"></iframe>
 
-According to Equation 2, the small particles land in a band from 0.93 to 1.10 mm. The large ones land from 2.19 to 2.62 mm. Between the bands is a gap with no particles, from 1.10 to 2.19 mm. 
+[View the CAD source files](cad/)
 
-The narrow entrance had to be wide enough to catch every particle and narrow enough for good separation. According to Equation 1, the largest particle will be approximately 2.38 mm from the top wall at the entrance, so 3.25mm was a good estimate for the narrow entance.
+I wanted to find something that would be comfortable to wear and secure without inhibiting wrist movement. So I decided to make a sort of glove that could go around her hand and tighten around her wrist. I started by making a soft neoprene glove and a separate vinyl glove that could be cleaned with wipes. I put the neoprene glove inside the vinyl glove so that the vinyl would not touch her skin. I placed the printed base between the layers of the glove with an opening through which the different sized probe holders could be screwed into the base and sewed everything together so it was all one piece. I used a watch band to secure the glove to Ellie's wrist.
 
-The wide section split the chamber's 19 mm width in half, leaving room for the 1.5 mm wall, which gave 8.75 mm. This needed to be wide enough for low resistance and narrow enough so there was not too much stretching, so this gave a good balance.
+![Ellie wearing the device](/assets/img/probe.jpg)
 
-The snake divider acts at the divider wall for the buffer coming through the sink path, and starts where the streamlines have spread out.
+![Close up](/assets/img/probe_close.png)
 
 ---
 
-# Instructions
+# Result
 
-**1. Design**
+The idea worked fairly well, with Ellie only noting that she would love to be able to adjust the angle at which the probe sits away from her hand.
 
-Start from the provided 25 × 75 mm base model.
-Keep the solid features on the mold as channels (empty space) in the PDMS.
-Keep channels at least 3 mm from the edges and 1.5 mm apart. Keep them at least 100 µm tall, and avoid features smaller than 50 µm.
-Use 1.0 mm posts sticking about 1 mm above the mold for the inlets and outlets.
-
-**2. Print**
-
-Orient the bottom face parallel to the resin vat so it prints perfectly flat.
-Pick a layer thickness that matches how fine your features are.
-
-**3. Post-process the mold**
-
-Wash 5 minutes in the large FormWash, then 5 minutes in the small one, never washing more than 15 minutes total.
-Dry upside down for 30 minutes without touch the inside of the mold.
-Cure for 60 seconds with no heat, then remove the supports.
-
-**4. Cast the PDMS**
-
-Cast mold in PDMS, let set, and peel the PDMS out of the mold.
-
-**5. Bond to glass**
-
-Press together the PDMS and glass plate.
-
-**6. Test**
-
-Connect the tubing with the liquid to the left side and syringe pumps to the right.
-Set the pump rates to match your outlet split.
-
----
-
-# Discussion 
-
-Resin printing allows or very fine detail, which is critical on a piece as small as a microfluidic device and uncommon in other printing techniques. It also generates smooth surfaces that are able to bond to glass. It is relatively fast, inexpensive, and easy. Many other printing techniques require a cleanroom or fancier lab, while resin printing can be done anywhere.
-
-Making the channels taller and the pinch wider would allow the design to handle larger particle sizes. Shrinking the pinch would allow for smaller particles. Adding more outlets with new boundaries and pump rates would allow for more variety in particle size. Adjusting pump rates is a simple way to adjust for different sizes without reprinting.
-
-Printer resolution and surface roughness of prints can be more of an issue with smaller particles. Small particles often end up coming close together naturally which shrinks the gap between bands.
-
----
-
-# Multimedia
-
-![Device dimensions](/assets/img/microfluidic_dim.png)
-
-![Plasma Treating](/assets/img/Plasma-Treating-Image(1).jpg)
-
-![Casted device](/assets/img/microfluidic_device.jpg)
-
-[![Device working – click to watch on YouTube](https://youtu.be/3_vwljCcCoQ)](https://youtu.be/3_vwljCcCoQ)
-
-ting or machining a simple shape is faster and cheaper.
