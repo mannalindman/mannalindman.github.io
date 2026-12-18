@@ -33,9 +33,15 @@ The result is a part that minimizes the material used while still allowing the s
 
 # CAD Model
 
-Explore the design in three dimensions and examine how the rigid handles and flexible spring fit together.
+**17-4 PH**
 
-<iframe src="https://vanderbilt643.autodesk360.com/shares/public/SH90d2dQT28d5b6028112473af0a02b03be9?mode=embed" width="640" height="480" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true"  frameborder="0"></iframe>
+<iframe src="https://vanderbilt643.autodesk360.com/shares/public/SH0b002QT4f665d759cfcbcc6c7b3bcdd5c0?mode=embed" width="640" height="480" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true"  frameborder="0"></iframe>
+
+[View the CAD source files](cad/)
+
+**AlSi10Mg**
+
+<iframe src="https://vanderbilt643.autodesk360.com/shares/public/SH0b002QT4f665d759cfa381709fd2117f0a?mode=embed" width="640" height="480" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true"  frameborder="0"></iframe>
 
 [View the CAD source files](cad/)
 
