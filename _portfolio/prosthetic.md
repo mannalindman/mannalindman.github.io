@@ -19,7 +19,7 @@ Ellie is an ER nurse who is missing all five fingers on her left hand. She still
 
 # Approach
 
-To hold the probe, I made two different sized probe holders in CAD and a small round base with threads so that the probe holders could be screwed into the base. This allowed ellie to be able to easily change the sizes of probe holder in between different probes. 
+To hold the probe, I made two different sized probe holders in CAD and a small round base with threads so that the probe holders could be screwed into the base. This allowed Ellie to be able to easily change the sizes of probe holder in between different probes. The slits in the top of the probe holder allow for a strip of Velcro to squeeze the probe into place. Holes in the base allow for it to be sewn into the glove securely.
 
 **CAD Model**
 
