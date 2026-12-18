@@ -2,11 +2,8 @@
 title: "Microfluidic Device"
 excerpt: "A custom resin printed microfluidic device for separating particles"
 header:
-  image: /assets/img/skateboard_assembly.jpg
-  teaser: /assets/img/hanger.jpg
-gallery:
-  - image_path: assets/img/skateboard_assembly_side.jpg
-  - image_path: assets/img/hanger_side.jpg
+  image: /assets/img/microfluidic_device.jpg
+  teaser: /assets/img/microfulidic_device.jpg
    
 ---
 
@@ -119,50 +116,10 @@ Printer resolution and surface roughness of prints can be more of an issue with 
 
 ![Device dimensions](/assets/img/microfluidic_dim.png)
 
+![Plasma Treating](/assets/img/Plasma-Treating-Image(1).jpg)
+
 ![Casted device](/assets/img/microfluidic_device.jpg)
 
 [![Device working – click to watch on YouTube](https://youtu.be/3_vwljCcCoQ)](https://youtu.be/3_vwljCcCoQ)
 
----
-
-## Demonstration
-
-See the completed system in action.
-
-![GIF of the assembly driving](/assets/img/drivetrain.gif)
-
-This first GIF shows what the assembly would look like when the skateboard is driving forward.
-
-![GIF of the assembly turning](/assets/img/turning.gif)
-
-This GIF shows what the assembly would look like when the skateboard is turning, and demonstrates the ability of the hanger to pivot.
-
----
-
-## Discussion
-
-**1. Generative Design and Powder Bed Fusion**
-
-[3D Printing Meets High Performance in Czinger Hypercars](https://www.asme.org/topics-resources/content/3d-printing-meets-high-performance-in-czinger-hypercars)
-
-Generative design produces organic, lattice-like shapes. It can create hollow sections, smooth blends and thin branches that follow given load paths. These shapes are difficult to machine or cast because a cutting tool can't reach inside, and a mold can't release them. Powder Bed Fusion builds parts one layer at a time and uses powder, so the complexity of the shape costs almost nothing extra. The surrounding powder also supports the part during the build, which means that it needs few support structures. Once the manufacturing limits are gone, generative design can also merge parts that used to be separate pieces.
-
-A commercial example is the Czinger 21C hypercar. Czinger designs its structural parts with computational optimization driven by load and stress data and then prints them in metal. One of these parts, the BrakeNode, merges the brake caliper and the steering knuckle into a single printed structure. This decreases the part count and the weight. The rear subframe and gearbox case are printed the same way. Fewer parts means fewer fasteners and joints that can loosen or crack, less assembly labor, and a simpler supply chain.
-
-**2. Load Cases**
-
-Generative design is based off of loads, and it only knows about the loads inputed by the user. So these must be good in order to generate a good design. If a load is missing, the algorithm removes the material that would have resisted it and the part can fail. If a load is too large the part ends up too heavy, which defeats the point of the study. The process can be improved by taking real measurements. This can be done with strain gauges or an accelerometer placed on a truck during riding to show the actual peak loads.
-
-To determine what loads should be used for this assignment, I took into consideration the loads from the assignment such as torque and an estimated rider weight of 90 kg. I estimated each magnitude using simple physics and AI assistance to find the force of the rider split over 4 wheels, tire friction coefficient for carving, and belt tension. All forces were split into load cases, because they do not happen simultaneously.
-
-**3. Outcome Comparison**
-
-The two materials used were AlSi10Mg aluminum and 17-4 PH stainless steel. The AlSi10Mg turned out very chunky and thick with about 242,000 mm^3 of material, while the 17-4 PH was much thinner with only 54,000 mm^3 of material. 17-4 PH is stronger and stiffer, so less material was needed and a lighter part was generated. However, because of how thin it is, it is harder to print and more sensitive to defects. The AlSi10Mg part is more robust and cheaper. For this project, I went with the 17-4 PH.
-
-**4. Generative Design Critiques**
-
-Generative design is a useful tool because it explores many shapes I would never have drawn. It helps you find clear load paths between the axles, pivot, kingpin and motor. On the other hand, setting it up took a lot of work. Every preserve, obstacle, constraint and load had to be perfect, and small mistakes change the result significantly or stop the study. The outputs often need cleanup in the Form workspace, can have thin features that are hard to print, and are hard to edit later because they are meshes instead of parametric features. It also depends on expensive powder printing machines, which is a limitation. Generative design is most useful when weight really matters and production volumes are low: aerospace brackets, racing and hypercar parts, drones, medical implants, and custom one-off parts like this hanger. It is less useful for cheap, high-volume parts, where casting or machining a simple shape is faster and cheaper.
-
----
-
-{% include gallery caption="Gallery" %}
+ting or machining a simple shape is faster and cheaper.
